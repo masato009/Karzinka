@@ -1,76 +1,47 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <link rel="stylesheet" href="styles.css">
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <script src="app.js"></script>
-  <title>Mahsulot</title>
+  <link rel="stylesheet" href="styles.css">
+  <title>Mahsulotlar</title>
 </head>
-
 <body>
-  <ul>
-    <li><a href="#" title="CSS Tutorial"><img src="icon.png"></a></li>
-    <li><a href="#" title="CSS Tutorial">Sing in</a></li>
-    <li><a href="#" title="CSS Tutorial">Kategoriya</a></li>
-    <li><a href="#" title="CSS Tutorial">Mahsulotlar</a></li>
-    <li><a href="#" title="CSS Tutorial">Bosh Sahifa</a></li>
-    <li style="float: left;"><a href="#" class="home" style="letter-spacing: 5px;font-size: 25px;"
-        title="CSS Tutorial"><b>Karzinka</b></a></li>
-  </ul>
-  <div class="big">
-    <div class="not">
-      <img src="Katana.webp" alt="">
-      <p>
-        Nomi:Katana<br>Narxi:550 $
-      </p>
-      <div class="Miqdor">
-        <button id="minus" onclick="minus()">-</button>
-        <p id="miqdor">0</p>
-        <button id="pilus" onclick="plus()">+</button>
-      </div>
-      <button id="ten">Buy</button>
-    </div>
-    <div class="not">
-      <img src="pc1.webp" alt="">
-      <p>
-        Nomi:PC<br>Narxi:600$
-      </p>
-      <div class="Miqdor">
-        <button id="minus1" onclick="minus1()">-</button>
-        <p id="miqdor1">0</p>
-        <button id="pilus1" onclick="plus1()">+</button>
-      </div>
-      <button id="ten">Buy</button>
-    </div>
-    <div class="not">
-      <img src="redmagic-11-pro.jpg" alt="">
-      <p>
-        Nomi:Redmagic 11 <br>
-        Narxi:1000$
-      </p>
-      <div class="Miqdor">
-        <button id="minus2" onclick="minus2()">-</button>
-        <p id="miqdor2">0</p>
-        <button id="pilus2" onclick="plus2()">+</button>
-      </div>
-      <button id="ten">Buy</button>
-    </div>
-    <div class="not">
-      <img src="monitor1.jpg" alt="">
-      <p>
-        Nomi:Monitor <br>
-        Narxi;800$
-      </p>
-      <div class="Miqdor">
-        <button id="minus3" onclick="minus3()">-</button>
-        <p id="miqdor3">0</p>
-        <button id="pilus3" onclick="plus3()">+</button>
-      </div>
-      <button id="ten">Buy</button>
-    </div>
+
+<ul>
+  <li><a href="savat.html"><img src="icon.png"></a></li>
+  <li><a href="#">Sign in</a></li>
+  <li><a href="#">Kategoriya</a></li>
+  <li><a href="#">Mahsulotlar</a></li>
+  <li><a href="#">Bosh sahifa</a></li>
+  <li style="float:left"><a class="home"><b>Karzinka</b></a></li>
+</ul>
+
+<div class="big">
+
+  <div class="not">
+    <img src="Katana.webp">
+    <p>Nomi: Katana <br> Narxi: 550$</p>
+    <button class="buy" onclick="addToCart('Katana',550)">Buy</button>
   </div>
+
+  <div class="not">
+    <img src="pc1.webp">
+    <p>Nomi: PC <br> Narxi: 600$</p>
+    <button class="buy" onclick="addToCart('PC',600)">Buy</button>
+  </div>
+
+  <div class="not">
+    <img src="redmagic-11-pro.jpg">
+    <p>Nomi: Redmagic 11 <br> Narxi: 1000$</p>
+    <button class="buy" onclick="addToCart('Redmagic 11',1000)">Buy</button>
+  </div>
+
+  <div class="not">
+    <img src="monitor1.jpg">
+    <p>Nomi: Monitor <br> Narxi: 800$</p>
+    <button class="buy" onclick="addToCart('Monitor',800)">Buy</button>
+  </div>
+</div>
+<script src="app.js"></script>
 </body>
 </html>
