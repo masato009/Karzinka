@@ -1,0 +1,175 @@
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #cc2727;
+}
+
+ul {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 80px;
+}
+
+li {
+  float: right;
+  width: 120px;
+  margin: 15px;
+}
+
+li a {
+  display: block;
+  color: rgb(255, 255, 255);
+  text-align: center;
+  padding: 16px;
+  text-decoration: none;
+}
+
+body {
+  margin: auto;
+}
+
+body {
+  background-color: rgb(250, 250, 244);
+}
+
+
+.big {
+  display: grid;
+  grid-template-columns: 25% 25% 25% 25%;
+  gap: auto;
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-top: 100px;
+}
+
+.big img {
+  width: 140px
+}
+
+.big img:hover {
+  scale: 1.1;
+
+}
+
+.not {
+  align-items: center;
+  padding: 60px;
+  padding-bottom: 20px;
+  margin: 20px;
+  text-align: center;
+  border: 5px solid #ac090931;
+  background-color: rgb(250, 250, 244);
+  border-radius: 7px;
+}
+
+.note {
+  align-items: center;
+  padding: 60px;
+  padding-bottom: 20px;
+  margin: 20px;
+  text-align: center;
+  border: 1px solid #00000031;
+}
+
+.are {
+  align-items: center;
+  padding: 60px;
+  padding-bottom: 20px;
+  margin: 20px;
+  text-align: center;
+  border: 1px solid #00000031;
+}
+
+.ten {
+  border: 1px solid #4551b9;
+  padding: 4px;
+  border-radius: 6px;
+  background-color: #4954b3;
+  color: #fff;
+}
+
+#ten{
+  padding-left: 70px;
+  padding-right: 70px;
+  padding-top: 6px;
+  padding-bottom: 6px;
+  margin-top: 10px;
+  margin-right: 10px;
+  background-color: #6470dc;
+  border: none;
+  border-radius: 7px;
+  color: #fff;
+}
+
+#ten:hover{
+background-color: #1d2fd1;
+}
+
+a {
+  color: #fff;
+  font-family: Arial, Helvetica, sans-serif, unset;
+  text-decoration: none;
+}
+
+a:link,
+a:visited {
+  color: #fff;
+}
+
+a:hover,
+a:active {
+  color: #6d6d6d;
+}
+
+
+
+.Miqdor{  
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-left: 25px;
+}
+#minus,#pilus{
+  color: #fff;
+  background-color: #6470dc;
+  padding: 10px;
+  border: none;
+}
+#minus:hover,#pilus:hover{
+  background-color: #1d2fd1;
+}
+
+#minus1,#pilus1{
+  color: #fff;
+  background-color: #6470dc;
+  padding: 10px;
+  border: none;
+}
+#minus1:hover,#pilus1:hover{
+  background-color: #1d2fd1;
+}
+
+#minus2,#pilus2{
+  color: #fff;
+  background-color: #6470dc;
+  padding: 10px;
+  border: none;
+}
+#minus2:hover,#pilus2:hover{
+  background-color: #1d2fd1;
+}
+
+#minus3,#pilus3{
+  color: #fff;
+  background-color: #6470dc;
+  padding: 10px;
+  border: none;
+}
+#minus3:hover,#pilus3:hover{
+  background-color: #1d2fd1;
+}
+
+/* Navbar haqidagi ma'lumot */
